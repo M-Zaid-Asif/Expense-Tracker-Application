@@ -1,0 +1,17 @@
+# Node modules
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment files
+Frontend/.env
+Backend/.env
+
+# Build outputs
+Frontend/dist/
+Backend/build/
+
+# OS or editor junk
+.DS_Store
+*.log
+*.sqlite
+*.env.local
