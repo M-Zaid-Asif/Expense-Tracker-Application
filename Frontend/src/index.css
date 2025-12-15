@@ -1,9 +1,38 @@
 @import "tailwindcss";
 
-h1,h2,h3,h4,h5{
-    font-family: 'Poppins', sans-serif;
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
-p, span, th, td{
-    font-family: 'Roboto ', sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Inter', sans-serif;
+}
+
+p,
+span,
+th,
+td,
+label,
+input,
+li {
+    font-family: 'Roboto', sans-serif;
+}
+
+@media (min-width:1800px) {
+    header{
+        justify-content: center;
+    }
+    
+    main{
+        width: 1200px;
+        margin: 0 auto;
+    }
 }
